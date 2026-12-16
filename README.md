@@ -27,6 +27,22 @@ I built LogHub with the help of LLM coding assistants. I designed the whole stru
 - **Security**: local accounts and Microsoft Entra ID (OpenID Connect), roles and permissions, API keys, secure session cookies, CSRF protection, login rate limiting and lockout, security headers.
 - **Runs anywhere**: one Docker image plus PostgreSQL; Docker Compose or Azure Container Apps.
 
+## Screenshots
+
+The following screenshots use sample data from an online store.
+
+**Dashboard** — Spot a spike in errors and warnings across 24 hours of traffic.
+
+![Dashboard with event volume, log levels, API keys and the most frequent event types](docs/screenshots/dashboard.png)
+
+**Events** — Open a payment timeout to inspect the exception, trace ID and order details.
+
+![Expanded payment error with structured properties and saved filters in the Signals panel](docs/screenshots/events.png)
+
+**Alerts** — Set a threshold of five payment errors in five minutes and limit notifications to one every 30 minutes.
+
+![Alert rules with thresholds, notification intervals and last delivery times](docs/screenshots/alerts.png)
+
 ## Stack
 
 | Layer | Technology |
